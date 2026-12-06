@@ -27,6 +27,9 @@ A real-time Schwarzschild black hole in C++ and OpenGL. Every pixel traces a lig
 - **Disk brightness** is scaled by one factor `g` per spot. It combines the Doppler effect from the disk's orbital motion with the redshift from climbing out of gravity.
 - **The camera and the rock** are moved by the same GR orbit code in `physics.cpp`.
 
+## Controls
+
+Click the icons and drag the sliders, or use the keys.
 
 | On screen | Key | What it does |
 |---|---|---|
