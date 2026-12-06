@@ -26,17 +26,14 @@ A real-time Schwarzschild black hole in C++ and OpenGL. Every pixel traces a lig
 - **The camera and the rock** are moved by the same GR orbit code in `physics.cpp`.
 
 
-## Controls
-
-Click the icons and drag the sliders, or use the keys.
-
 | On screen | Key | What it does |
+|---|---|---|
 | **THROW** | Space | Fires the rock toward the hole |
 | **BRAKE** | W | Slows your orbit by 5% |
 | **THRUST** | S | Speeds up your orbit by 5% |
 | **CLOSE** | C | Moves the camera to r = 8, close to the hole |
-| **SPEED** slider || How fast the rock is thrown (0.05 to 0.9 of the speed of light) |
-| **IMPACT** slider || How far off-centre the rock is aimed (0 to 30). 0 is straight at the hole |
+| **SPEED** slider | ← / → | How fast the rock is thrown (0.05 to 0.9 of the speed of light) |
+| **IMPACT** slider | ↓ / ↑ | How far off-centre the rock is aimed (0 to 30). 0 is straight at the hole |
 
 The window title shows the current impact `b`, speed `v` and camera radius `r`. The terminal prints whether the rock was **SWALLOWED** or **escaped**. If the camera falls in or flies away, it resets.
 
