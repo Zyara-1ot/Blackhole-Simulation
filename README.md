@@ -2,8 +2,7 @@
 
 A real-time Schwarzschild black hole in C++ and OpenGL. Every pixel traces a light ray that bends through curved space, using the equations of general relativity.
 
-![black hole](<img width="1208" height="880" alt="Screenshot From 2026-12-05 22-47-18" src="https://github.com/user-attachments/assets/a8d233a6-feeb-4635-a65b-9e6e29b9fe54" />
-)
+![black hole](screenshot.png)
 
 ## What you see
 
